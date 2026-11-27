@@ -1,0 +1,31 @@
+01. 0.820 | expected=1 predicted=1
+02. 0.922 | expected=1 predicted=1
+03. 0.708 | expected=1 predicted=1
+04. 0.773 | expected=1 predicted=1
+05. 1.000 | expected=1 predicted=1
+06. 0.475 | expected=1 predicted=0
+07. 0.702 | expected=1 predicted=1
+08. 0.821 | expected=1 predicted=1
+09. 0.922 | expected=1 predicted=1
+10. 1.000 | expected=1 predicted=1
+11. 0.391 | expected=1 predicted=0
+12. 0.568 | expected=1 predicted=0
+13. 0.453 | expected=0 predicted=0
+14. 0.125 | expected=0 predicted=0
+15. 0.100 | expected=0 predicted=0
+16. 0.022 | expected=0 predicted=0
+17. 0.256 | expected=0 predicted=0
+18. 0.635 | expected=0 predicted=0
+19. 0.695 | expected=0 predicted=1
+20. 0.837 | expected=0 predicted=1
+21. 0.559 | expected=0 predicted=0
+22. 0.627 | expected=0 predicted=0
+23. 0.839 | expected=0 predicted=1
+24. 0.103 | expected=0 predicted=0
+Accuracy: 75.00%
+Precision: 75.00%
+Recall: 75.00%
+F1: 75.00%
+Confusion matrix (labels 0, 1):
+[[9 3]
+ [3 9]]
